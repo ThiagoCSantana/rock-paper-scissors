@@ -11,3 +11,10 @@ function getComputerChoice() {
     }
 }
 
+function getHumanChoice(){
+    const message = "Rock, Paper or Scissors?";
+    let choice = prompt(message);
+    choice = choice.charAt(0).toUpperCase() + choice.slice(1);
+    return choice;
+}
+
