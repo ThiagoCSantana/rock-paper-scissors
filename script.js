@@ -7,7 +7,7 @@ function getComputerChoice() {
     } else if (randomNumber == 2) {
         return "Paper";
     } else {
-        return "Scissors";
+        return "Scissor";
     }
 }
 
@@ -23,7 +23,7 @@ function playRound(humanChoice, computerChoice) {
         console.log(`${humanChoice} do not beats ${computerChoice}. Tie`)
     } else if (
         (humanChoice == "Rock" && computerChoice == "Paper") ||
-        (humanChoice == "Paper" && computerChoice == "Scissors") ||
+        (humanChoice == "Paper" && computerChoice == "Scissor") ||
         (humanChoice == "Scissors" && computerChoice == "Rock")) {
             console.log(`${computerChoice} beats ${humanChoice}. Computer Wins.`)
             computerScore++;
@@ -34,8 +34,36 @@ function playRound(humanChoice, computerChoice) {
 }
 
 function isComputerWinner() {
-    if (computerScore > humanScore) 
-        return true
-    else
-        return false
+    if (computerScore > humanScore) {
+        return true;
+    } else {
+        return false;
+    }
 }
+
+function playGame () {
+    for (let i = 0; i < 5; i++) {
+        humanSelection = getHumanChoice();
+        computerSelection = getComputerChoice();
+        playRound(humanSelection,computerSelection);
+    }
+    if (computerScore == humanScore) {
+        console.log(`\n
+            Computer Score: ${computerScore}\n
+            Human Score: ${humanScore}\n
+            Draws!`);
+    } else if (isComputerWinner()){
+            console.log(`\n
+            Computer Score: ${computerScore}\n
+            Human Score: ${humanScore}\n
+            Computer Wins!`);
+    } else {
+            console.log(`\n
+            Computer Score: ${computerScore}\n
+            Human Score: ${humanScore}\n
+            Human Wins!`);
+    }
+
+}
+
+playGame();
