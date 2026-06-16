@@ -18,3 +18,16 @@ function getHumanChoice(){
     return choice;
 }
 
+function playRound(humanChoice, computerChoice) {
+    if (humanChoice == computerChoice) {
+        console.log(`${humanChoice} do not beats ${computerChoice}. Tie`)
+    } else if (
+        (humanChoice == "Rock" && computerChoice == "Paper") ||
+        (humanChoice == "Paper" && computerChoice == "Scissors") ||
+        (humanChoice == "Scissors" && computerChoice == "Rock")) {
+            console.log(`${computerChoice} beats ${humanChoice}. Computer Wins.`)
+        } else {
+            console.log(`${humanChoice} beats ${computerChoice}. Human Wins.`)
+        }
+}
+
