@@ -26,8 +26,10 @@ function playRound(humanChoice, computerChoice) {
         (humanChoice == "Paper" && computerChoice == "Scissors") ||
         (humanChoice == "Scissors" && computerChoice == "Rock")) {
             console.log(`${computerChoice} beats ${humanChoice}. Computer Wins.`)
+            computerScore++;
         } else {
             console.log(`${humanChoice} beats ${computerChoice}. Human Wins.`)
+            humanScore++;
         }
 }
 
