@@ -33,6 +33,9 @@ function playRound(humanChoice, computerChoice) {
         }
 }
 
-humanSelection = getHumanChoice();
-computerSelection = getComputerChoice();
-playRound(humanSelection,computerSelection);
+function isComputerWinner() {
+    if (computerScore > humanScore) 
+        return true
+    else
+        return false
+}
