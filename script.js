@@ -31,3 +31,6 @@ function playRound(humanChoice, computerChoice) {
         }
 }
 
+humanSelection = getHumanChoice();
+computerSelection = getComputerChoice();
+playRound(humanSelection,computerSelection);
